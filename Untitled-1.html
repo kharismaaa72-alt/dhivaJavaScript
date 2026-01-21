@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Dhiva Mayangsari</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fecfef, #a8edea, #fed6e3);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #333;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            padding: 30px;
+            max-width: 400px;
+            text-align: center;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: #ddd;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            color: #666;
+            object-fit: cover; 
+        }
+        h1 {
+            color: #ff6b9d;
+            margin-bottom: 10px;
+        }
+        p {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        .info {
+            display: none; 
+            margin-top: 20px;
+        }
+        button {
+            background: linear-gradient(45deg, #ff6b9d, #c44569);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 20px;
+        }
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img class="photo" src="dhivaatkd.webp" alt="Foto Dhiva Mayangsari"> 
+        <h1>About Me</h1>
+        <p><strong>Nama:</strong> Dhiva Mayangsari</p>
+        <p><strong>Tempat Tanggal Lahir:</strong> Pasuruan,29 Mei 2010</p>
+        <p><strong>Hobi:</strong> Mendengarkan Musik,Menonton Film</p>
+        <div class="info" id="moreInfo">
+            <p><strong>Alamat:</strong> Purwodadi </p>
+            <p><strong>Email:</strong> dhivamayangsari@gmail.com</p>
+            <p><strong>Deskripsi:</strong> Saya Sangat suka pergi jalan jalan ke 
+                museum yang mengarah kepada zaman dahulu,selain mengetahui apa saja
+                yang ada di zaman itu,saya juga dapat merasakan bahagia karena melihat 
+                barang barang kuno yang sebelumnya belum saya ketahui</p>
+        </div>
+        <button onclick="toggleInfo()">Tampilkan Lebih Banyak</button>
+    </div>
+
+    <script>
+        function toggleInfo() {
+            const info = document.getElementById('moreInfo');
+            if (info.style.display === 'none' || info.style.display === '') {
+                info.style.display = 'block';
+            } else {
+                info.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
